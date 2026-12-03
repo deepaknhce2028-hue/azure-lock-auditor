@@ -3,8 +3,7 @@ from datetime import datetime
 from fastapi import FastAPI
 from fastapi.responses import HTMLResponse
 from azure.identity import DefaultAzureCredential
-from azure.mgmt.resource.resources import ResourceManagementClient
-from azure.mgmt.resource.locks import ManagementLockClient
+from azure.mgmt.resource import ResourceManagementClient, ManagementLockClient
 
 app = FastAPI()
 
