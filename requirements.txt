@@ -1,0 +1,5 @@
+azure-identity
+azure-mgmt-resource
+fastapi
+uvicorn
+gunicorn
