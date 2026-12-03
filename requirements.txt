@@ -1,5 +1,5 @@
 azure-identity
-azure-mgmt-resource
+azure-mgmt-resource==23.2.0
 fastapi
 uvicorn
 gunicorn
